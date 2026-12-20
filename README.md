@@ -37,7 +37,6 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img alt="zaqiikhwan's GitHub Stats" height="170" src="https://github-readme-stats.vercel.app/api?username=zaqiikhwan&show_icons=true&count_private=true&theme=react&hide_border=true&bg_color=1d2a3a" />
   <img alt="zaqiikhwan's Top Languages" height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaqiikhwan&langs_count=8&count_private=true&layout=compact&title_color=ffffff&theme=react&hide_border=true&bg_color=1d2a3a" />
 </p>
 
